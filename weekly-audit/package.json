@@ -1,0 +1,17 @@
+{
+  "name": "weekly-audit",
+  "version": "1.0.0",
+  "description": "Claude Code Usage Report Parser — Ana Retore / THE COSMO",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "audit": "node index.js"
+  },
+  "author": "Ana Retore — THE COSMO",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {},
+  "keywords": ["claude-code", "analytics", "audit", "developer-tools", "productivity"]
+}
